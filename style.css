@@ -1,7 +1,12 @@
 :root{--bg:#f6f8fb;--ink:#15202b;--muted:#5f6b78;--accent:#1d6bd8;--card:#fff}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1318;--ink:#eef2f6;--muted:#9aa6b2;--accent:#5b9bff;--card:#181d24}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}
+*{box-sizing:border-box}body{margin:0;word-break:keep-all;overflow-wrap:break-word;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}
 main{max-width:720px;margin:0 auto;padding:32px 16px 64px}h1{font-size:28px;margin:0 0 4px}
 h2{font-size:20px;margin:40px 0 8px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--muted) 30%,transparent)}
 h3{font-size:16px;margin:20px 0 4px}.muted{color:var(--muted);font-size:14px}
 nav a{display:inline-block;margin:0 10px 8px 0;color:var(--accent);text-decoration:none;font-weight:600}a{color:var(--accent)}ul{padding-left:20px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:24px;font-weight:600}.top img{border-radius:13px}
+.cta{display:inline-block;background:#1d6bd8;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:12px}
+.shots{display:flex;gap:12px;margin:24px 0}.shots img{flex:1 1 0;min-width:0;width:100%;height:auto;border-radius:18px;border:1px solid color-mix(in srgb,var(--muted) 30%,transparent)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid color-mix(in srgb,var(--muted) 30%,transparent)}
