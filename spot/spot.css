@@ -1,0 +1,6 @@
+[hidden]{display:none!important}
+.spot{background:var(--card);border-radius:18px;padding:24px 20px;margin-bottom:24px}
+.spot h1{font-size:18px;color:var(--accent);margin:0 0 12px}.spot p{margin:0 0 8px;overflow-wrap:anywhere}
+.place{font-weight:600}.floor{font-size:clamp(72px,28vw,132px);font-weight:800;line-height:1}.number{font-size:40px;font-weight:700;line-height:1.2}
+.spot .cta{display:block;text-align:center;margin:16px 0}
+.promo{display:flex;gap:14px;align-items:flex-start}.promo img{border-radius:13px}.promo h2{font-size:17px;margin:0;padding:0;border:0}.promo p{margin:4px 0 8px}.promo a{font-weight:700}
